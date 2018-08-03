@@ -18,9 +18,12 @@ For the command body, the following conventions are used:
 * A string in all-caps describes a variable that must be provided by the user.
 
 ## ROLL
-**Command strings:** roll, r
+**Command Strings:** roll, r
+
 **Command Body:** [w][a|d] NUM_OF_SUCCESS_DICE [+NUM_OF_MASTERY_DICE] SKILL_TO_ROLL [> TARGET_NUMBER]
+
 **Description:** This command will perform a roll using the specified number of success dice plus a feat die and print out a message with the roll results.
+
 The body is broken down as follows:
 * w - include if the roll is performed by a weary character.
 * a - include if the roll is performed with advantage (roll the feat die twice and keep the best result). This cannot be paired with the 'd' option.
@@ -29,3 +32,10 @@ The body is broken down as follows:
 * NUM_OF_MASTERY_DICE - the number of mastery dice to roll. These dice will not appear in the final result, but are rolled along with the success dice and then NUM_OF_SUCCESS_DICE best rolls are kept and printed.
 * SKILL_TO_ROLL - the skill/attribute being rolled.
 * TARGET_NUMBER - the target number that must be reached to succeed. If this field is absent, the TN is assumed to be 14.
+
+## ADVERSARY
+**Command Strings:** adversary, adv, a
+
+**Command Body:** [w][a|d] NUM_OF_SUCCESS_DICE [+NUM_OF_MASTERY_DICE] SKILL_TO_ROLL [> TARGET_NUMBER]
+
+**Description:** This is the same as the Roll Command, except that is is for use with adversaries. Adversaries get an automatic success on a different result of the feat die and have a different result on the same die that gives a value of 0. It was decided to implement this as a separate command to prevent the addition of another option to the roll command.
