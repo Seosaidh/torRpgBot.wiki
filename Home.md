@@ -5,3 +5,8 @@ There is a good bot that does most of this developed by Zed (you can find him on
 This bot is not really designed to be used across multiple servers, although nothing really prevents that. However, since it's open-source Java, just about anyone should be able to host their own instance.
 
 Instructions on how to download and run this bot will be forthcoming. As will coding practices for any who want to contribute to this project.
+
+# Dependencies
+This project has the following dependencies:
+* [JDA](https://github.com/DV8FromTheWorld/JDA)
+* [Log4J2](https://logging.apache.org/log4j/2.x/)
