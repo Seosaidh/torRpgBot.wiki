@@ -20,7 +20,7 @@ For the command body, the following conventions are used:
 ## ROLL
 **Command Strings:** roll, r
 
-**Command Body:** [w][a|d] NUM_OF_SUCCESS_DICE [+NUM_OF_MASTERY_DICE] SKILL_TO_ROLL [> TARGET_NUMBER]
+**Command Body:** [w][a|d] NUM_OF_SUCCESS_DICE [(NUM_OF_MASTERY_DICE)] [[+|-] MODIFIER] SKILL_TO_ROLL [> TARGET_NUMBER]
 
 **Description:** This command will perform a roll using the specified number of success dice plus a feat die and print out a message with the roll results.
 
@@ -30,12 +30,30 @@ The body is broken down as follows:
 * d - include if the roll is performed with disadvantage (roll the feat die twice and keep the worst result). This cannot be paired with the 'a' option.
 * NUM_OF_SUCCESS_DICE - the number of success dice to roll. This is equal to the character's skill level plus any bonus dice.
 * NUM_OF_MASTERY_DICE - the number of mastery dice to roll. These dice will not appear in the final result, but are rolled along with the success dice and then NUM_OF_SUCCESS_DICE best rolls are kept and printed.
+* MODIFIER - A flat modifier to add (or subtract if the "-" is specified) to the final result.
 * SKILL_TO_ROLL - the skill/attribute being rolled.
 * TARGET_NUMBER - the target number that must be reached to succeed. If this field is absent, the TN is assumed to be 14.
 
 ## ADVERSARY
 **Command Strings:** adversary, adv, a
 
-**Command Body:** [w][a|d] NUM_OF_SUCCESS_DICE [+NUM_OF_MASTERY_DICE] SKILL_TO_ROLL [> TARGET_NUMBER]
+**Command Body:** [w][a|d] NUM_OF_SUCCESS_DICE [(NUM_OF_MASTERY_DICE)] [[+|-] MODIFIER] SKILL_TO_ROLL [> TARGET_NUMBER]
 
 **Description:** This is the same as the Roll Command, except that is is for use with adversaries. Adversaries get an automatic success on a different result of the feat die and have a different result on the same die that gives a value of 0. It was decided to implement this as a separate command to prevent the addition of another option to the roll command.
+
+# To Be Implemented
+The following commands are currently planned, but are not fully implemented
+
+## Help
+**Command Strings:** help, h
+
+**Command Body:** None
+
+**Description:** This command will send a private message to the user who sent the command message. The contents of the PM will consist of a list of the available commands, their aliases, their body syntax, and their descriptions. In short, it will basically PM this page to the user.
+
+## Set Flag
+**Command String:** setFlag
+
+**Command Body:** FLAG_TO_SET
+
+**Description:** This will set the command flag string on the current server to FLAG_TO_SET. This should only affect the current server, and should be saved across bot reboots.
