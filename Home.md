@@ -10,6 +10,7 @@ Instructions on how to download and run this bot will be forthcoming. As will co
 This project has the following dependencies:
 * [JDA](https://github.com/DV8FromTheWorld/JDA)
 * [Log4J2](https://logging.apache.org/log4j/2.x/)
+* [GSON](https://github.com/google/gson)
 
 
 # PLEASE NOTE THAT THIS PROJECT IS CURRENTLY UNFINISHED AND IS NOT READY FOR ANY DEPLOYMENT.
