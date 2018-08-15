@@ -11,4 +11,4 @@ The following guidelines should be followed by all who desire to contribute to t
 The steps below will detail how to set up the development environment in Eclipse. They assume that git is already installed on the development environment.
 
 1. Clone the repository
-2. 
+2. TBD
