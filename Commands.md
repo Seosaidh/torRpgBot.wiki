@@ -41,15 +41,15 @@ The body is broken down as follows:
 
 **Description:** This is the same as the Roll Command, except that is is for use with adversaries. Adversaries get an automatic success on a different result of the feat die and have a different result on the same die that gives a value of 0. It was decided to implement this as a separate command to prevent the addition of another option to the roll command.
 
-# To Be Implemented
-The following commands are currently planned, but are not fully implemented
-
 ## Help
 **Command Strings:** help, h
 
 **Command Body:** None
 
 **Description:** This command will send a private message to the user who sent the command message. The contents of the PM will consist of a list of the available commands, their aliases, their body syntax, and their descriptions. In short, it will basically PM this page to the user.
+
+# To Be Implemented
+The following commands are currently planned, but are not fully implemented
 
 ## Set Flag
 **Command String:** setFlag
