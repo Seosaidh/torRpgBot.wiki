@@ -51,12 +51,10 @@ Once all these steps are followed, you should be able to run the bot by simply d
 Once you've set up your own instance of the bot, you need to follow these steps to add it to your server:
 1. Go back to the [applications page](https://discordapp.com/developers/applications/)
 2. Select the torRpgBot
-3. Under the Bot tab in the sidebar, you will see a selection of permissions. Choose which permissions to give the bot. At minimum, torRpg bot needs the following permissions:
-* Send Messages
-4. Copy the resulting permissions integer and save it for later (don't worry too much if you get this wrong, you can edit the permissions given to the bot later from your server permissions settings)
-5. Under the General Information tab, copy the client ID
-6. Enter the following URL into your browser, replacing BOTID with the client ID from step 5 and PERMISSIONS with the permissions integer from step 4:  https://discordapp.com/oauth2/authorize?&client_id={BOTID}&scope={scope}&permissions={PERMISSIONS}
-7. Log into Discord and then select the server to add the bot to
+3. Under the OAuth2 in the sidebar, check the bot scope and at least the Send Messages permission:
+![boturl](https://user-images.githubusercontent.com/42014971/44221474-a525b400-a14f-11e8-9e71-a31b5978dfd6.png) 
+4. Copy the URL that is generated and enter it into a browser
+5. Log into Discord and then select the server to add the bot to
 
 On the server the bot exists on, you can add emojis to represent the dice faces instead of just having the bot print out plain numbers. If you want this feature, you need to define the following emojis:
 * d61
