@@ -81,4 +81,4 @@ On the server the bot exists on, you can add emojis to represent the dice faces 
 * d1211
 * d1212
 
-Once defined, the bot will use the pertinent emoji as the display result for the associated die face. On my own server, I use the icons found [here](https://drive.google.com/drive/folders/0B04X83PvYP1vWXRIb1JKV19aNnc). You just have to re-name the d12eye and d12rune to d1211 and d1212, as well as upload two copies of the d61-3 and append "weary" to one copy of each.
+Once defined, the bot will use the pertinent emoji as the display result for the associated die face. On my own server, I use the icons found [here](https://drive.google.com/drive/folders/0B04X83PvYP1vWXRIb1JKV19aNnc)(kindly provided by Bill). You just have to re-name the d12eye and d12rune to d1211 and d1212, as well as upload two copies of the d61-3 and append "weary" to one copy of each.
