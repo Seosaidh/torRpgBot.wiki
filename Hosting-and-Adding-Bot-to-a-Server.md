@@ -17,22 +17,15 @@ Follow these instructions in order to set up your own Discord bot. You will need
 2. Follow regular installation of Java onto your machine, using defaults.
 
 # Download Latest torRpgBot Jar
-1. Go to the [Code page](https://github.com/Seosaidh/torRpgBot) for the torRpgBot repository.
-2. On the branch pull-down, select the tags tab and then select the latest release tag.
-![release](https://user-images.githubusercontent.com/42014971/44147069-73ca8074-a060-11e8-8169-39d2e06ef9ab.png)
-3. Download the repository by clicking on Clone or download and then on Download Zip
-![download](https://user-images.githubusercontent.com/42014971/44147104-9c785dfc-a060-11e8-9832-d10332dc22a1.png)
-4. Unzip the repository
-5. In the unzipped folder, you should be able to find a bin folder that contains two files:
-* log4j2.xml
-* torRpgBot.jar
-6. The torRpgBot.jar is the Java executable that will run the bot.
+1. Go to the [Release page](https://github.com/Seosaidh/torRpgBot/releases) for the torRpgBot repository.
+2. Download the latest release
+3. Extract the zip file
 
 # Configuration File
-The configuration file goes in the bin folder along with the log4j2.xml and torRpgBot.jar files. Below, find an example of a configuration file:
+A default configuration file can be found in the torRpgBot directory unzipped from the release zip file. It should look like this:
 
 > {
->   "botToken": "PLACE_TOKEN_FROM_BOT_SETUP_HERE",
+>   "botToken": "PLACE_BOT_TOKEN_HERE",
 >
 >   "commandFlags": [
 >
@@ -48,6 +41,7 @@ The configuration file goes in the bin folder along with the log4j2.xml and torR
 >
 > }
 
+Simply replace the placeholder for the bot token with the token retrieved earlier during the bot setup.
 If you want to customize the command flag for your server, then you can add another element to the commandFlags array by placing the following string immediately after the curly-brace following the line with "commandFlag": "!":
 `, { "server": "NAME_OF_SERVER_WHERE_THIS_FLAG_WILL_BE_USED", "commandFlag": "FLAG"`
 
