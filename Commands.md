@@ -48,12 +48,16 @@ The body is broken down as follows:
 
 **Description:** This command will send a private message to the user who sent the command message. The contents of the PM will consist of a list of the available commands, their aliases, their body syntax, and their descriptions. In short, it will basically PM this page to the user.
 
-# To Be Implemented
-The following commands are currently planned, but are not fully implemented
-
 ## Set Flag
 **Command String:** setFlag
 
 **Command Body:** FLAG_TO_SET
 
-**Description:** This will set the command flag string on the current server to FLAG_TO_SET. This should only affect the current server, and should be saved across bot reboots.
+**Description:** This will set the command flag string on the current server to FLAG_TO_SET. This only affects the current server, and will be saved across bot reboots.
+
+## Free Dice
+**Command String:** d, dice
+
+**Command Body:** Xd12 Yd6
+
+**Description:** This will roll X d12s and Y d6s and then print the results. The order of the dice specifiers does not matter. If X or Y is 0, you may omit the entire dice specifier. But you must roll at least one die.
