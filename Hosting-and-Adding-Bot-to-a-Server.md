@@ -80,3 +80,7 @@ On the server the bot exists on, you can add emojis to represent the dice faces 
 * d1212
 
 Once defined, the bot will use the pertinent emoji as the display result for the associated die face. On my own server, I use the icons found [here](https://drive.google.com/drive/folders/0B04X83PvYP1vWXRIb1JKV19aNnc)(kindly provided by Bill).
+
+
+# Upgrading From Older Version
+In order to upgrade from an older version, follow the steps under Download Latest torRpgBot jar, but extract to a different directory. Then end your currently running bot (CTRL-C while the Windows bash window is open), copy the new jar over the old one, and then re-start the bot.
