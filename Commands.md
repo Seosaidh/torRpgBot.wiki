@@ -61,3 +61,10 @@ The body is broken down as follows:
 **Command Body:** Xd12 Yd6
 
 **Description:** This will roll X d12s and Y d6s and then print the results. The order of the dice specifiers does not matter. If X or Y is 0, you may omit the entire dice specifier. But you must roll at least one die.
+
+## Reload Emotes
+**Command String:** reloadEmotes
+
+**Command Body:** None
+
+**Description:** This will reload the emotes for the server. This should only be issued if the dice emotes the bot cares about have been changed on the server.
