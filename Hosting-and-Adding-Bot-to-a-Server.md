@@ -78,8 +78,31 @@ On the server the bot exists on, you can add emojis to represent the dice faces 
 * d1210
 * d1211
 * d1212
+* ad61
+* ad61weary
+* ad62
+* ad62weary
+* ad63
+* ad63weary
+* ad64
+* ad65
+* ad66
+* ad121
+* ad122
+* ad123
+* ad124
+* ad125
+* ad126
+* ad127
+* ad128
+* ad129
+* ad1210
+* ad1211
+* ad1212
 
 Once defined, the bot will use the pertinent emoji as the display result for the associated die face. On my own server, I use the icons found [here](https://drive.google.com/drive/folders/0B04X83PvYP1vWXRIb1JKV19aNnc)(kindly provided by Bill).
+
+The emojis prefaced with "a" will be used for the adversary roll, while the other set are used for the regular roll. If the "a" emojis are not defined, then the bot will use the corresponding non-"a" emoji if available.
 
 
 # Upgrading From Older Version
